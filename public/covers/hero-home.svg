@@ -1,0 +1,15 @@
+<svg width="1200" height="900" viewBox="0 0 1200 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="1200" height="900" fill="#F3F4EC"/>
+<path d="M0 724C198 608 412 594 628 654C850 716 1036 724 1200 640V900H0V724Z" fill="#DCE5D5"/>
+<circle cx="894" cy="238" r="126" fill="#D8E6CC"/>
+<path d="M182 608C286 540 372 458 452 338" stroke="#95AC89" stroke-width="28" stroke-linecap="round"/>
+<path d="M322 640C398 584 470 516 538 418" stroke="#6A865E" stroke-width="20" stroke-linecap="round"/>
+<rect x="490" y="322" width="250" height="256" rx="38" fill="#607A5B"/>
+<rect x="598" y="250" width="34" height="328" fill="#E8F0E3"/>
+<rect x="490" y="430" width="250" height="34" fill="#E8F0E3"/>
+<path d="M614 252C556 238 522 194 540 164C560 130 608 144 614 252Z" fill="#CBDDBF"/>
+<path d="M614 252C672 238 706 194 688 164C668 130 620 144 614 252Z" fill="#BBD1AF"/>
+<circle cx="330" cy="292" r="118" fill="#E8E1D0"/>
+<path d="M278 344C306 302 340 270 392 242" stroke="#607A5B" stroke-width="18" stroke-linecap="round"/>
+<path d="M846 538C908 478 972 450 1044 442" stroke="#9CB391" stroke-width="24" stroke-linecap="round"/>
+</svg>
